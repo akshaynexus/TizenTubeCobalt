@@ -1,5 +1,4 @@
 *.pyc
-# Settings directory for eclipse
 .settings/
 /buildbot
 /gyp-mac-tool
@@ -10,3 +9,55 @@
 _certs/
 .coverage
 compile_commands.json
+
+# === Build outputs ===
+out/
+build/
+gen/
+dist/
+target/
+*.o
+*.obj
+*.so
+*.a
+*.lib
+*.dll
+*.dylib
+
+# === Android build ===
+*.ap_
+*.aab
+
+# keep ONLY release APK (adjust path if needed)
+!out/**/*.apk
+!build/**/*.apk
+
+# === Ninja / GN ===
+*.ninja
+*.ninja_log
+*.ninja_deps
+*.stamp
+args.gn
+
+# === Python junk ===
+__pycache__/
+*.pyo
+*.pyd
+
+# === Node / tooling ===
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# === IDE / OS ===
+.DS_Store
+Thumbs.db
+
+# === Logs ===
+*.log
+
+# === Coverage / temp ===
+coverage/
+tmp/
+temp/
